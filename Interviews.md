@@ -69,7 +69,6 @@ hvad gør du for at beskytte dine personlige ejendele?
 Hvilke faktorer er vigtigst for dig ved valg af et sikkerhedskamera? (multible choice)
 - Pris
 - Billedkvalitet
-- Nattevision
 - Bevægelsessensor
 - Lydaktivering
 - Mobilnotifikationer
@@ -90,7 +89,6 @@ Ville du være interesseret i et overvågningskamera, der aktiveres af lyd?
 Hvilke lyde mener du burde udløse en optagelse? (multiple choice)
 - Glasskår
 - Høj tale/skrig
-- Dør, der brydes op
 - Dyrelyde (fx hundegøen)
 - Andet (tekstfelt)
 

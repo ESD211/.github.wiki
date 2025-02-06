@@ -11,3 +11,5 @@ Here's a few question, we hope you're able to anwser.
 - If you're able to how much does it cost to produce the cheapest security camera?
 - Do you use software or hardware based tracking?
 - Have you implemented an event classifier, by that we mean does your system see events and tries to guess whats happening?
+
+Best Regards, Students at AAU.
